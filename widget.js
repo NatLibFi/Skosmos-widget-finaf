@@ -511,6 +511,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // 2) and there is a prefLabel
     // 3) and the json-ld data can be found
     // 4) and there is an identifier
+    TITLEWINDOW.renderedTitles = {}
     if (
       data.pageType !== 'concept' ||
       data.prefLabels.length === 0 ||
